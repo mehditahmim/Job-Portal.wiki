@@ -42,4 +42,6 @@ Programming language: The team will use HTML-CSS to design the whole website and
 3.  Create a repo in github and invite others,  assist members regarding git issues.
 4. Update Github-Wiki(documentation).
 5. Come up with everything about phpDocumentor.
-                  | **Action** | **Allocated team member(s)** | **deadline** |
+                 
+ | **Action** | **Allocated team member(s)** | **deadline** |
+ | Action-1   | KA                           | 19
