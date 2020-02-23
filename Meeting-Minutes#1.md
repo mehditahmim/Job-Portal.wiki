@@ -1,4 +1,4 @@
-**Date**: 18-02-22, **Location**: Study hall
+1. **Date**: 18-02-22, **Location**: Study hall
 **Attendees**: Rahat Anwar(RA)-1620788647
                S.M.Iftikhar Rasha(IF) –1620221042
                Sheikh Tahmim Mehdi(TM)–1612139042
@@ -9,14 +9,17 @@
 **Decissions**
 =============
 Programming language: The team will use HTML-CSS to design the whole website and php language to connect the database.
-2. Tools the team will use to buildthisproject:a) For source code: Git 
-                                               b) For documentation GitHubwiki,phpDocumentor 
-                                               c) For communication: Slack
-                                               d) Organizing plan projects: Trello
-                                               e) Bootstrap -laravel frameworks if needed.
 
+2. Tools the team will use to build this project:
 
-3. Coding Standards: 
+                   a) For source code: Git 
+                   b) For documentation GitHubwiki,phpDocumentor 
+                   c) For communication: Slack
+                   d) Organizing plan projects: Trello
+                   e) Bootstrap -laravel frameworks if needed.
+
+3. Coding standard
+
                    a)Naming Convention:
                        -Use of lower case letters to name single word Local variables.Example: name
                        -Use of underscore ‘_’to separate the words in a Local variable.Example: my_name
@@ -43,5 +46,10 @@ Programming language: The team will use HTML-CSS to design the whole website and
 4. Update Github-Wiki(documentation).
 5. Come up with everything about phpDocumentor.
                  
- | **Action** | **Allocated team member(s)** | **deadline** |
- | Action-1   | KA                           | 19
+ | Action     | Allocated team member(s)     | deadline |
+ | --- | --- | ---|
+ | Action-1   | KA                           | 19/02/2020       |
+ | Action-2   | IF                           | 19/02/2020       |
+ | Action-3   | TM                           | 19/02/2020       |
+ | Action-4   | IF                           | 24/02/2020       |
+ | Action-5   | RA,KA                        | 24/02/2020       |
