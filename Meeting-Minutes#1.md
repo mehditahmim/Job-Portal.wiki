@@ -34,9 +34,11 @@ Programming language: The team will use HTML-CSS to design the whole website and
                       -Conditional statements must be written in such a way so that it could be differentiated from 
                        function call statements. While writing if, for, while, switch etc there must be one space gap 
                        between the keyword and the opening parenthesis.
-                       Example: if (a, b)-There must be a space after giving a comma between two function arguments.-Put 
-                       opening parentheses after methods or conditional statements.-The code following the end of the 
-                       parenthesis will start from a new line.-Put closing parenthesis on a new line.
+                       Example: if (a, b)
+                       -There must be a space after giving a comma between two function arguments.
+                       -Put opening parentheses after methods or conditional statements.
+                       -The code following the end of the parenthesis will start from a new line.
+                       -Put closing parenthesis on a new line.
                        Example: uploadPhoto(){ //code here}d) Alignment:Every block of code and curly braces must be 
                        aligned.
 **Actions**
