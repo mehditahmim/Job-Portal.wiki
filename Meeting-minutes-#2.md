@@ -1,0 +1,1 @@
+[The outcome of the second meeting  is uploaded onto drive](https://drive.google.com/file/d/1YmrbRs0juA3_OboDGcxcH1LqRUBdBWQQ/view?usp=sharing)
