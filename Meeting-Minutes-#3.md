@@ -1,0 +1,1 @@
+[Link to meeting minute #3](https://drive.google.com/open?id=1B5JwyXHr4m7X0673aBeXT02xPmmpkCzp)
