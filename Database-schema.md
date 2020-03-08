@@ -1,0 +1,1 @@
+[Link to database schema](https://drive.google.com/file/d/1JhLZMwD9KjsrShD97vZlBWghrRbAShQ7/view?usp=sharing)
